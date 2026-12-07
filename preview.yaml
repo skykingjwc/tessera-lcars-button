@@ -1,0 +1,11 @@
+tiles:
+  - tile: button
+    name: RED ALERT
+    entity: script.red_alert
+    sizes: [2x1]
+    card_background: none
+states:
+  script.red_alert:
+    state: "off"
+    attributes:
+      friendly_name: Red Alert

@@ -1,0 +1,9 @@
+{
+  "_meta": {"name": "English"},
+  "screen": {"button": "LCARS BUTTON"},
+  "app": {
+    "name": "LCARS Button",
+    "summary": "A pill-shaped tile that runs a Home Assistant script.",
+    "tile_name": "LCARS Button"
+  }
+}

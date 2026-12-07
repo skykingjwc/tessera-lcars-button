@@ -1,0 +1,11 @@
+font:
+  - file: "/absolute/path/to/Tungsten-Book.ttf"
+    id: lcars_button_tungsten_book
+    size: ${FONT_HEADLINE_SIZE}
+    bpp: 4
+    glyphs:
+      - " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789"
+      - "!\u0022#$%&'()*+,-./:;<=>?@[\\]^_`{|}~"
+
+lcars_button:
+  label_font: lcars_button_tungsten_book

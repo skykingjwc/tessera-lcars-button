@@ -1,0 +1,21 @@
+id: lcars_button
+version: 0.1.0
+api: "0.8"
+icon: script
+maintainer: lcars-button
+license: MIT
+stage: beta
+topics: [home]
+requires:
+  esphome: 2026.6.2
+boards: any
+flash_kb: 4
+permissions:
+  home_assistant_actions: [script.turn_on]
+tiles:
+  - id: button
+    name: tile_name
+    icon: script
+    sizes: { min: 2x1, max: 2x1 }
+    memory: 500
+    domains: [script]
